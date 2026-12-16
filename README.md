@@ -1,2 +1,26 @@
-# karim-mansour
-Karim Mansour — personal website for a civil engineer: profile, projects, services and contact. Arabic-first with an English switch. Under construction.
+# كريم منصور · Karim Mansour
+
+موقع شخصي لمهندس مدني: نبذة، الخبرات، المشاريع، والخدمات الاستشارية، ونموذج تواصل.
+
+A personal website for a civil engineer: profile, projects, services and contact.
+
+> **الحالة: تحت البناء** — الشاشات جاهزة للمراجعة، والكود لسه بيتكتب. الريبو هيتحدّث بالكود وصور الشاشات أول ما البناء يخلص.
+
+<p align="center">
+  <img src="docs/hero.jpg" alt="شاشة التصميم" width="860" />
+</p>
+
+## الشاشات
+
+- **الرئيسية** — نبذة وسنوات الخبرة.
+- **المشاريع** — أعمال ومشاريع بالتفاصيل والصور.
+- **الخدمات** — تصميم وإشراف واستشارات.
+- **تواصل** — نموذج رسالة وبيانات الاتصال.
+
+## التقنية
+
+React + Vite — عربي أولًا مع تبديل إنجليزي، وصفحات ثابتة بدون باك إند.
+
+---
+
+**صاحب المشروع:** Mohamed Ghannem · مشروع من دفعة ١٥ متجر وموقع (ديسمبر ٢٠٢٦).
