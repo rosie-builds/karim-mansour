@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Karim Mansour — Civil / Structural Engineer</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--paper:#F6F3EC;--paper2:#EFEBE1;--ink:#15191D;--ink2:#2A3038;--muted:#6E757C;--rule:rgba(21,25,29,.14);--terra:#B4552D}
+html,body{background:var(--paper)}
+body{font-family:'Inter','El Messiri',sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+img{display:block}
+.wrap{width:1440px;position:relative;overflow:hidden}
+.serif{font-family:'Fraunces','El Messiri',serif;font-weight:600;letter-spacing:-.02em;line-height:1.0}
+.lbl{font-size:9.5px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+.lbl.t{color:var(--terra)}
+/* nav */
+.nav{height:84px;display:flex;align-items:center;justify-content:space-between;padding:0 64px;border-bottom:1px solid var(--rule)}
+.brand{display:flex;align-items:baseline;gap:14px}
+.brand .nm{font-family:'Fraunces','El Messiri',serif;font-weight:600;font-size:22px;letter-spacing:-.02em}
+.brand .nm i{font-style:italic;color:var(--terra)}
+.brand .tag{font-size:9.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);padding-left:14px;border-left:1px solid var(--rule)}
+.links{display:flex;align-items:center;gap:34px}
+.links a{font-size:12.5px;color:var(--ink2);text-decoration:none;font-weight:500}
+.links a.on{color:var(--ink);font-weight:700}
+.nav .btn{height:42px;padding:0 20px;display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:#fff;font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;border-radius:2px;text-decoration:none}
+/* hero */
+.hero{display:grid;grid-template-columns:1fr 520px;gap:0;padding:0;border-bottom:1px solid var(--rule)}
+.hl{padding:44px 64px 40px 64px}
+.hl .eyebrow{display:flex;align-items:center;gap:12px}
+.hl .eyebrow .dot{width:6px;height:6px;border-radius:50%;background:var(--terra)}
+.hl h1{font-family:'Fraunces','El Messiri',serif;font-weight:600;font-size:68px;line-height:.96;letter-spacing:-.035em;margin-top:26px}
+.hl h1 i{font-style:italic;color:var(--terra)}
+.hl p.lede{font-size:15px;line-height:1.72;color:var(--ink2);margin-top:26px;max-width:520px}
+.hl .cta{display:flex;align-items:center;gap:14px;margin-top:38px}
+.hl .cta .b1{height:50px;padding:0 26px;display:inline-flex;align-items:center;gap:10px;background:var(--terra);color:#fff;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;border-radius:2px;text-decoration:none}
+.hl .cta .b2{height:50px;padding:0 24px;display:inline-flex;align-items:center;border:1px solid var(--ink);color:var(--ink);font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;border-radius:2px;text-decoration:none}
+.hl .meta{display:flex;gap:0;margin-top:34px;padding-top:20px;border-top:1px solid var(--rule)}
+.hl .meta div{flex:1;border-right:1px solid var(--rule);padding-right:18px}
+.hl .meta div:last-child{border-right:0;padding-left:18px}
+.hl .meta .n{font-family:'Fraunces','El Messiri',serif;font-weight:600;font-size:26px;letter-spacing:-.02em}
+.hl .meta .n em{font-style:normal;color:var(--terra);font-size:15px}
+.hl .meta .k{font-size:9.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-top:7px}
+.hr{position:relative;background:var(--paper2);border-left:1px solid var(--rule)}
+.hr img{width:100%;height:100%;object-fit:cover;object-position:center 14%}
+.hr .badge{position:absolute;left:0;bottom:0;background:var(--terra);color:#fff;padding:11px 16px;font-size:9.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.hr .idcard{position:absolute;right:0;bottom:0;background:rgba(246,243,236,.94);backdrop-filter:blur(6px);padding:16px 18px;border-left:1px solid var(--rule);border-top:1px solid var(--rule);min-width:186px}
+.hr .idcard .row{display:flex;justify-content:space-between;gap:14px;font-size:10.5px;padding:5px 0;border-bottom:1px dashed rgba(21,25,29,.12)}
+.hr .idcard .row:last-child{border-bottom:0}
+.hr .idcard .k{color:var(--muted);letter-spacing:.06em;text-transform:uppercase;font-size:9px;font-weight:700}
+.hr .idcard .v{font-weight:600}
+/* strip */
+.strip{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--rule)}
+.strip div{padding:26px 64px 26px 26px;border-right:1px solid var(--rule)}
+.strip div:first-child{padding-left:64px}
+.strip div:last-child{border-right:0}
+.strip .h{font-size:12.5px;font-weight:700;margin-top:10px}
+.strip .p{font-size:11.5px;line-height:1.6;color:var(--muted);margin-top:6px}
+/* work */
+.work{padding:44px 64px 0}
+.work .head{display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:26px}
+.work .head h2{font-family:'Fraunces','El Messiri',serif;font-weight:600;font-size:32px;letter-spacing:-.03em;margin-top:12px}
+.work .head .all{font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--terra);text-decoration:none;padding-bottom:4px;border-bottom:1px solid var(--terra)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#fff;border:1px solid var(--rule);border-radius:2px;overflow:hidden}
+.card .im{height:196px;background:var(--paper2);overflow:hidden}
+.card .im img{width:100%;height:100%;object-fit:cover}
+.card .bd{padding:18px 18px 20px}
+.card .bd .tp{display:flex;justify-content:space-between;align-items:center}
+.card .bd .yr{font-size:9.5px;font-weight:700;letter-spacing:.14em;color:var(--muted)}
+.card .bd h3{font-family:'Fraunces','El Messiri',serif;font-weight:600;font-size:19px;letter-spacing:-.02em;margin-top:9px}
+.card .bd p{font-size:11.5px;line-height:1.62;color:var(--muted);margin-top:8px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="nav">
+    <div class="brand">
+      <div class="nm">Karim <i>Mansour</i></div>
+      <div class="tag">Civil / Structural</div>
+    </div>
+    <div class="links">
+      <a href="#" class="on">Home</a>
+      <a href="#">About</a>
+      <a href="#">Experience</a>
+      <a href="#">Projects</a>
+      <a href="#">Credentials</a>
+    </div>
+    <a href="#" class="btn">Contact
+      <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 10L10 2M10 2H4M10 2v6" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </a>
+  </div>
+
+  <div class="hero">
+    <div class="hl">
+      <div class="eyebrow"><span class="dot"></span><span class="lbl t">Cairo, Egypt · Available for projects</span></div>
+      <h1>Structures that<br>hold, and<br><i>hold up.</i></h1>
+      <p class="lede">Twelve years of design and site engineering across bridges, interchanges and reinforced concrete buildings. I take a structure from soil report to as-built, and I stay on site until the last pour.</p>
+      <div class="cta">
+        <a href="#" class="b1">Request my CV
+          <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 10L10 2M10 2H4M10 2v6" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </a>
+        <a href="#" class="b2">View projects</a>
+      </div>
+      <div class="meta">
+        <div><div class="n">12<em> yrs</em></div><div class="k">Experience</div></div>
+        <div><div class="n">38</div><div class="k">Projects delivered</div></div>
+        <div><div class="n">6</div><div class="k">Bridges &amp; interchanges</div></div>
+        <div><div class="n">PMP<em> · FE</em></div><div class="k">Certified</div></div>
+      </div>
+    </div>
+    <div class="hr">
+      <img src="assets/portrait.jpg" alt="Karim Mansour">
+      <div class="idcard">
+        <div class="row"><span class="k">Role</span><span class="v">Sr. Structural Eng.</span></div>
+        <div class="row"><span class="k">Focus</span><span class="v">Bridges · RC</span></div>
+        <div class="row"><span class="k">Codes</span><span class="v">ECP · AASHTO</span></div>
+        <div class="row"><span class="k">Status</span><span class="v" style="color:#B4552D">Open</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="strip">
+    <div><div class="lbl">01 — Design</div><div class="h">Structural analysis &amp; detailing</div><div class="p">SAP2000, ETABS, SAFE. Load takedown, seismic and wind checks to ECP 201.</div></div>
+    <div><div class="lbl">02 — Site</div><div class="h">Site supervision</div><div class="p">Rebar inspection, concrete quality control, and contractor coordination through handover.</div></div>
+    <div><div class="lbl">03 — Review</div><div class="h">Peer review &amp; value engineering</div><div class="p">Second-opinion checks on consultant packages, with savings held to the same safety margins.</div></div>
+    <div><div class="lbl">04 — Documentation</div><div class="h">Shop drawings &amp; as-built</div><div class="p">Bar bending schedules, method statements and a clean as-built set the client can file.</div></div>
+  </div>
+
+  <div class="work">
+    <div class="head">
+      <div>
+        <div class="lbl t">Selected work</div>
+        <h2>Projects on the record</h2>
+      </div>
+      <a href="#" class="all">All 5 projects</a>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <div class="im"><img src="assets/bridge-sunrise.jpg" alt=""></div>
+        <div class="bd">
+          <div class="tp"><span class="lbl t">Bridges</span><span class="yr">2023</span></div>
+          <h3>Qanater El Khayreya Bridge</h3>
+          <p>186 m prestressed box girder crossing the Nile branch. Design lead from foundation to deck.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="im"><img src="assets/bridge-pillars.jpg" alt=""></div>
+        <div class="bd">
+          <div class="tp"><span class="lbl t">Bridges</span><span class="yr">2022</span></div>
+          <h3>Ring Road Overpass, Giza</h3>
+          <p>Four-span continuous viaduct over live traffic, built in night closures with segmental launching.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="im"><img src="assets/blueprints.jpg" alt=""></div>
+        <div class="bd">
+          <div class="tp"><span class="lbl t">Roads</span><span class="yr">2024</span></div>
+          <h3>Rod El Farag interchange study</h3>
+          <p>Feasibility and structural study for a new ramp connection, including staging and traffic phasing.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>

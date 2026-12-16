@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#DCDAD4;font-family:'Inter','El Messiri',sans-serif}
+.screen{width:390px;height:844px;position:relative;overflow:hidden;background:#F6F3EC;color:#15191D;isolation:isolate}
+.top{background:#F6F3EC;color:#15191D;padding:0 0 14px}
+.sbar{height:44px;display:flex;align-items:center;justify-content:space-between;padding:0 22px 0 26px;font-size:13px;font-weight:800}
+.apphead{display:flex;align-items:center;justify-content:space-between;padding:2px 20px 0}
+.brand{display:flex;align-items:center;gap:9px}
+.brand .dot{width:26px;height:26px;border-radius:2px;background:#B4552D;color:#FFFFFF;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:800}
+.brand b{font-family:'El Messiri',serif;font-size:14px;letter-spacing:-.01em;display:block;line-height:1}
+.brand small{font-size:8.5px;font-weight:800;opacity:.6;letter-spacing:.06em}
+.av{width:32px;height:32px;border-radius:999px;background:#B4552D;color:#FFFFFF;display:flex;align-items:center;justify-content:center;font-size:11.5px;font-weight:800}
+.title{padding:16px 20px 0;display:flex;align-items:flex-end;justify-content:space-between}
+.title h1{font-family:'El Messiri',serif;font-size:23px;font-weight:700;letter-spacing:-.01em}
+.title .cnt{font-size:10.5px;font-weight:800;opacity:.6;padding-bottom:4px}
+.search{margin:12px 20px 0;height:42px;background:#FFFFFF;border:1px solid #DFD9CC;border-radius:3px;display:flex;align-items:center;gap:9px;padding:0 13px;font-size:11.5px;font-weight:700;color:#6E757C}
+.search svg{width:15px;height:15px;stroke:#6E757C;fill:none;stroke-width:1.9;flex:0 0 auto}
+.chips{display:flex;gap:7px;padding:12px 20px 0;overflow:hidden}
+.chip{height:31px;padding:0 11px;border-radius:999px;border:1px solid #DFD9CC;background:#FFFFFF;display:flex;align-items:center;gap:6px;font-size:10.5px;font-weight:800;color:#6E757C;white-space:nowrap;flex:0 0 auto}
+.chip b{font-size:9.5px;opacity:.85}
+.chip.on{background:#B4552D;border-color:#B4552D;color:#FFFFFF}
+.list{padding:12px 20px 0;display:flex;flex-direction:column;gap:10px}
+.ocard{background:#FFFFFF;border:1px solid #DFD9CC;border-radius:3px;padding:12px 13px}
+.ocard .r1{display:flex;align-items:center;justify-content:space-between}
+.oid{font-size:11px;font-weight:800;letter-spacing:.02em}
+.badge{font-size:9px;font-weight:800;padding:4px 8px;border-radius:999px;white-space:nowrap}
+.b-run{background:#FBEEDA;color:#7A4E0C}
+.b-ok{background:#E4F1E9;color:#12512F}
+.b-wait{background:#E7ECF3;color:#2A4670}
+.ocard .cl{margin-top:9px;display:flex;align-items:center;gap:8px}
+.ocard .cl .n{font-size:12.5px;font-weight:800}
+.ocard .cl .ph{font-size:10px;font-weight:700;color:#6E757C;direction:ltr}
+.ocard .svc{font-size:10.5px;font-weight:700;color:#6E757C;margin-top:5px;line-height:1.5}
+.ocard .r3{display:flex;align-items:center;justify-content:space-between;margin-top:10px;padding-top:9px;border-top:1px solid #DFD9CC}
+.ocard .dt{font-size:10px;font-weight:800;color:#6E757C}
+.ocard .go{display:flex;align-items:center;gap:6px}
+.ocard .tot{font-family:'El Messiri',serif;font-size:14px;font-weight:700}
+.ocard .tot em{font-style:normal;font-family:'Inter','El Messiri',sans-serif;font-size:9.5px;font-weight:800;color:#6E757C}
+.ocard .go svg{width:13px;height:13px;stroke:#6E757C;fill:none;stroke-width:2;opacity:.6}
+.tabbar{position:absolute;left:0;right:0;bottom:0;height:70px;background:#FBF7EF;border-top:3px double #D6CBBB;display:flex;align-items:center;justify-content:space-around;padding-bottom:4px}
+.tabbar a{position:relative;display:flex;flex-direction:column;align-items:center;gap:6px;font-family:'El Messiri',serif;font-size:11px;font-weight:600;color:#8C8274;text-decoration:none}
+.tabbar a svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.1;stroke-linecap:round;stroke-linejoin:round}
+.tabbar a.on{color:#B4552D}
+.tabbar a.on::after{content:"";position:absolute;bottom:-5px;left:50%;margin-left:-2px;width:4px;height:4px;background:#B4552D}
+.list{padding-bottom:96px}
+</style></head>
+<body><div class="screen">
+  <div class="top">
+    <div class="sbar"><span>9:41</span><div style="display:flex;gap:6px;align-items:center"><svg width="17" height="11" viewBox="0 0 17 11" fill="none"><rect x="0" y="7" width="3" height="4" rx="1" fill="currentColor"/><rect x="4.5" y="5" width="3" height="6" rx="1" fill="currentColor"/><rect x="9" y="2.5" width="3" height="8.5" rx="1" fill="currentColor"/><rect x="13.5" y="0" width="3" height="11" rx="1" fill="currentColor"/></svg><svg width="23" height="11" viewBox="0 0 23 11" fill="none"><rect x="0.75" y="0.75" width="18" height="9.5" rx="2.6" stroke="currentColor" stroke-width="1.5"/><rect x="2.5" y="2.5" width="13" height="6" rx="1.2" fill="currentColor"/><path d="M20.5 4v3c1-.3 1.5-.9 1.5-1.5S21.5 4.3 20.5 4z" fill="currentColor"/></svg></div></div>
+    <div class="apphead">
+      <div class="brand"><div class="dot">K</div><div><b>Karim Mansour</b><small>لوحة التحكم</small></div></div>
+      <div class="av">م</div>
+    </div>
+    <div class="title"><h1>الطلبات</h1><div class="cnt">9 طلبات</div></div>
+    <div class="search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>ابحث برقم الطلب أو اسم العميل</div>
+  </div>
+  <div class="chips"><div class="chip on">الكل <b>9</b></div><div class="chip">مكتمل <b>4</b></div><div class="chip">قيد التنفيذ <b>2</b></div><div class="chip">بانتظار الدفع <b>2</b></div></div>
+  <div class="list"><div class="ocard">
+      <div class="r1"><span class="oid">KM-0142</span><span class="badge b-run">قيد التنفيذ</span></div>
+      <div class="cl"><span class="n">مكتب النيل للاستشارات</span><span class="ph">+20 100 442 7710</span></div>
+      <div class="svc">مراجعة تصميم كوبري · 4 أيام</div>
+      <div class="r3"><span class="dt">16 ديسمبر · 10:30 ص</span><div class="go"><span class="tot">14,000 <em>ج.م</em></span><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></div></div>
+    </div>
+    <div class="ocard">
+      <div class="r1"><span class="oid">KM-0141</span><span class="badge b-ok">مكتمل</span></div>
+      <div class="cl"><span class="n">شركة أطلس للتطوير</span><span class="ph">+20 101 220 8890</span></div>
+      <div class="svc">تقرير فحص منشأ خرساني</div>
+      <div class="r3"><span class="dt">16 ديسمبر · 9:00 ص</span><div class="go"><span class="tot">8,500 <em>ج.م</em></span><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></div></div>
+    </div>
+    <div class="ocard">
+      <div class="r1"><span class="oid">KM-0140</span><span class="badge b-wait">بانتظار الدفع</span></div>
+      <div class="cl"><span class="n">م. سارة عبد الله</span><span class="ph">+20 102 774 1190</span></div>
+      <div class="svc">استشارة تصميم · 3 ساعات</div>
+      <div class="r3"><span class="dt">15 ديسمبر · 2:00 م</span><div class="go"><span class="tot">6,000 <em>ج.م</em></span><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></div></div>
+    </div>
+    <div class="ocard">
+      <div class="r1"><span class="oid">KM-0139</span><span class="badge b-run">قيد التنفيذ</span></div>
+      <div class="cl"><span class="n">دار الهندسة المصرية</span><span class="ph">+20 106 118 4402</span></div>
+      <div class="svc">مراجعة أوراق تنفيذية · حزمة 2</div>
+      <div class="r3"><span class="dt">15 ديسمبر · 11:00 ص</span><div class="go"><span class="tot">22,000 <em>ج.م</em></span><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></div></div>
+    </div>
+    <div class="ocard">
+      <div class="r1"><span class="oid">KM-0138</span><span class="badge b-ok">مكتمل</span></div>
+      <div class="cl"><span class="n">مجموعة الرواد</span><span class="ph">+20 109 551 3320</span></div>
+      <div class="svc">زيارة موقع وتقرير حالة</div>
+      <div class="r3"><span class="dt">14 ديسمبر · 9:30 ص</span><div class="go"><span class="tot">9,300 <em>ج.م</em></span><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></div></div>
+    </div>
+    </div>
+  <div class="tabbar"><a href="#"><svg viewBox="0 0 24 24"><path d="M3.2 11.2L12 4l8.8 7.2"/><path d="M5.6 10.4V20h12.8v-9.6"/></svg>نظرة عامة</a><a href="#" class="on"><svg viewBox="0 0 24 24"><path d="M5 3.5h14v17H5z"/><path d="M8.5 8.5h7M8.5 12.5h7M8.5 16.5h4"/></svg>الطلبات</a><a href="#"><svg viewBox="0 0 24 24"><path d="M4 20V4h10.5L20 9.5V20z"/><path d="M14 4v6h6"/></svg>الخدمات</a><a href="#"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.4"/><path d="M5.5 20a6.5 6.5 0 0113 0"/></svg>العملاء</a></div>
+</div></body></html>
